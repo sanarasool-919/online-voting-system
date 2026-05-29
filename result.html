@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Results</title>
+    <link rel="stylesheet" href="candidate.css">
+</head>
+<body>
+<div class="news-ticker">
+    <marquee scrollamount="6">
+         📢 Important: University Election 2026 is now live! | 
+        🗳️ Cast your vote responsibly | 
+        📊 Results will be visible after voting closes
+        ..........
+        📢 University Election 2025 is now live! |
+        🗳️ Please cast your vote responsibly |
+        📊 Election results will be visible after voting closes |
+        ..........
+        📢 University Election 2026 is now live! |
+        🗳️ Please cast your vote responsibly |
+        📊 Election results will be visible after voting closes
+        ..........
+        📢 Important: University Election 2026 is now live! | 
+        🗳️ Cast your vote responsibly | 
+        📊 Results will be visible after voting closes
+        ..........
+        📢 University Election 2025 is now live! |
+        🗳️ Please cast your vote responsibly |
+        📊 Election results will be visible after voting closes |
+        ..........
+        📢 University Election 2026 is now live! |
+        🗳️ Please cast your vote responsibly |
+        📊 Election results will be visible after voting closes
+        ..........
+    </marquee>
+</div>
+<!-- NAVBAR -->
+<nav class="navbar">
+        <div class="logo">GO VOTE</div>
+        <ul class="nav-links">
+            <li><a href="index.html" >Home</a></li>
+            <li><a href="candidate.html" >Candidate</a></li>
+            <li><a href="result.html" class="active">Result</a></li>
+            <li><a href="about.html" >About</a></li>
+        </ul>
+    </nav>
+
+    
+
+<div class="container">
+    <section class="candidate-section">
+        <h1 style="text-align:center;">Select Year to View Result</h1>
+
+        <div class="year-buttons" style="text-align:center; margin:20px;">
+            <button onclick="showResult('year1')" class="year-btn">1st Year</button>
+            <button onclick="showResult('year2')" class="year-btn">2nd Year</button>
+            <button onclick="showResult('year3')" class="year-btn">3rd Year</button>
+        </div>
+
+        <div id="resultDisplay"></div>
+
+    </section>
+</div>
+
+<script src="voting.js"></script>
+
+</body>
+</html>

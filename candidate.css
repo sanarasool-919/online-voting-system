@@ -1,0 +1,270 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    display:flex;
+    flex-direction:column;
+    min-height:100vh;
+    font-family:Arial, Helvetica, sans-serif;
+    background:linear-gradient(to right,#eef2f7,#dbe6f6);
+}
+
+.container{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    width:100%;
+}
+
+/* Navbar */
+
+.navbar{
+    background:#0d47a1;
+    padding:0 30px;
+    height:60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Navbar slide animation */
+.navbar{
+    animation: slideDown 0.8s ease;
+}
+
+@keyframes slideDown{
+    from{
+        transform: translateY(-60px);
+        opacity:0;
+    }
+    to{
+        transform: translateY(0);
+        opacity:1;
+    }
+}
+
+.logo{
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.logo:hover{
+    color:#90caf9;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+}
+
+.nav-links a:hover,
+.nav-links .active{
+    color:#90caf9;
+}
+
+/* Candidate Section */
+
+.candidate-section{
+    text-align:center;
+    margin-top:80px;
+}
+
+.candidate-section h1{
+    font-size:32px;
+    margin-bottom:50px;
+    color:#222;
+}
+
+/* Buttons */
+
+.year-buttons{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:30px;
+}
+
+.year-btn{
+    width:170px;
+    padding:12px 0;
+    border:2px solid #1976d2;
+    border-radius:6px;
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    background:#1976d2;
+    transition:0.3s;
+}
+
+.year-btn:hover{
+    background:#0d47a1;
+    transform:scale(1.05);
+}
+
+/* Footer */
+
+.footer{
+    width:100%;
+    padding:10px 40px;
+    background:#0d47a1;
+}
+
+.footer-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.footer .social{
+    display:flex;
+    gap:12px;
+}
+
+.footer .social a{
+    font-size:22px;
+    color:white;
+    transition:0.3s;
+}
+
+.footer .social a:hover{
+    transform:scale(1.2);
+    color:#90caf9;
+}
+
+.footer ul{
+    display:flex;
+    list-style:none;
+}
+
+.footer ul li{
+    padding:0 8px;
+}
+
+.footer ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+.footer ul li a:hover{
+    color:#90caf9;
+}
+
+#resultDisplay{
+    max-width:600px;
+    margin:30px auto;
+}
+/* Button hover animation */
+
+.year-btn, button{
+    transition: all 0.3s ease;
+}
+
+.year-btn:hover, button:hover{
+    transform: scale(1.1);
+    background:#00aaff;
+    color:white;
+}
+
+.card{
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+.card {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+/* Header fade-in animation */
+.animated-header {
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(-30px);
+    animation: slideFadeIn 1s ease forwards;
+}
+
+@keyframes slideFadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+} 
+/* Header fade-in animation */
+.animated-header {
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(-30px);
+    animation: slideFadeIn 1s ease forwards;
+}
+
+@keyframes slideFadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* NEWS TICKER */
+.news-ticker {
+    width: 100%;
+    background: #2f2f2f;
+    color: white;
+    padding:6px;
+    font-size:14px;
+    }
+
+.news-ticker p {
+    display: inline-block;
+    padding-left: 100%;
+    animation: scrollNews 12s linear infinite;
+}
+
+/* Moving animation */
+@keyframes scrollNews {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+.news-ticker{
+    background:#2f2f2f;
+    color:white;
+    padding:8px;
+    font-size:14px;
+}
+
+form input{
+    width:320px;
+    height:42px;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    font-size:15px;
+    outline:none;
+}
+
+form input:focus{
+    border-color:#1976d2;
+    box-shadow:0 0 5px rgba(25,118,210,0.3);
+}

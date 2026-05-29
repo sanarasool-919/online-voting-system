@@ -1,0 +1,401 @@
+/* RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* FULL SCREEN CONTAINER */
+.container {
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(to right, #eef2f7, #dbe6f6);
+}
+
+/* CENTER CONTENT */
+.parent {
+  width: 100%;
+  margin: auto;
+}
+
+/* Navbar */
+.navbar {
+  background: #0d47a1;
+  padding: 0 30px;
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.logo:hover{
+  color: #90caf9;
+  transform: scale(1.1);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+  color: #90caf9;
+}
+
+/* HERO SECTION */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 60px;
+  flex-direction: row-reverse;
+  padding: 60px 60px;
+}
+
+/* LEFT CONTENT */
+.content {
+  width: 45%;
+  text-align: center;
+  padding: 20px;
+}
+
+.content h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.content p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* BUTTON */
+.content button {
+  padding: 12px 30px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.content button:hover{
+  background-color: #0d47a1;
+}
+
+/* IMAGE SECTION */
+.image {
+  width: 50%;
+  text-align: left;
+}
+
+.image img {
+  width: 90%;
+}
+
+/* SECOND SECTION */
+.vote-section {
+  background-color: white;
+  text-align: center;
+  padding: 10px 20px;
+}
+
+.vote-section h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #222;
+}
+
+/* CENTER IMAGE */
+.vote-image {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.vote-image img {
+  width: 300px;
+}
+
+/* BUTTON */
+.vote-btn {
+  padding: 12px 35px;
+  background-color: white;
+  color: #1976d2;
+  border: 2px solid #1976d2;
+  border-radius: 25px;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.vote-btn:hover {
+  background-color: #1976d2;
+  color: white;
+}
+
+/* ABOUT SECTION */
+.about-section {
+  background: linear-gradient(to right, #eef2f7, #dbe6f6);
+  padding: 60px 60px;
+}
+
+.about-section h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 50px;
+  color: #222;
+}
+
+/* Layout */
+.about-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Image */
+.about-image {
+  width: 50%;
+}
+
+.about-image img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+}
+
+/* Text */
+.about-text {
+  width: 45%;
+  text-align: center;
+}
+
+.about-text p {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.about-text h3 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.about-text p {
+  font-size: 17px;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* ABOUT PAGE */
+
+.about-page {
+  padding: 70px 120px;
+  background: linear-gradient(to right,#eef2f7,#dbe6f6);
+}
+
+.about-body {
+  background: linear-gradient(to right,#eef2f7,#dbe6f6);
+}
+
+.main-heading {
+  font-size: 36px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.sub-heading {
+  font-size: 32px;
+  margin-top: 50px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.about-description {
+  max-width: 900px;
+  margin: 0 auto 20px auto;
+  line-height: 1.7;
+  color: #444;
+  text-align: center;
+}
+
+/* Bullet List */
+.about-list {
+  max-width: 600px;
+  margin: 30px 0 30px 150px;
+  text-align: left;
+}
+
+.about-list li {
+  margin-bottom: 12px;
+}
+
+/* FOOTER */
+
+.footer{
+  width: 100%;
+  padding: 8px 40px;
+  background-color: #0d47a1;
+}
+
+.footer-top{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer .social{
+  display: flex;
+  gap: 12px;
+}
+
+.footer .social a{
+  font-size: 24px;
+  color: white;
+  transition: 0.3s ease;
+}
+
+.footer .social a:hover{
+  transform: scale(1.2);
+  color: #90caf9;
+}
+
+.footer ul{
+  display: flex;
+  list-style: none;
+}
+
+.footer ul li{
+  padding: 0 8px;
+}
+
+.footer ul li a{
+  color: white;
+  transition: 0.3s ease;
+}
+
+.footer ul li a:hover{
+  color: #90caf9;
+}
+
+/* Navbar animation */
+.navbar{
+    animation: slideDown 0.8s ease;
+}
+
+@keyframes slideDown{
+    from{
+        transform: translateY(-60px);
+        opacity:0;
+    }
+    to{
+        transform: translateY(0);
+        opacity:1;
+    }
+}
+
+.nav-links a {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #00aaff;
+    left: 0;
+    bottom: -5px;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+/* Announcement moving line */
+.announcement {
+    width: 100%;
+    background: #1976d2; /* Blue background */
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 10px 0;
+    overflow: hidden;
+    position: relative;
+    white-space: nowrap;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.announcement span {
+    display: inline-block;
+    padding-left: 100%;
+    animation: moveText 15s linear infinite;
+}
+
+@keyframes moveText {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-100%); }
+}
+/* Header animation for page load */
+.animated-header {
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(-30px);
+    animation: slideFadeIn 1s ease forwards;
+}
+
+@keyframes slideFadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* NEWS TICKER */
+.news-ticker{
+background:#2f2f2f;
+color:white;
+padding:6px;
+font-size:14px;
+}
+
+.news-ticker p {
+    display: inline-block;
+    padding-left: 100%;
+    animation: scrollNews 12s linear infinite;
+}
+
+/* Moving animation */
+@keyframes scrollNews {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}

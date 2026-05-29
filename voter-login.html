@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Voter Verification</title>
+    <link rel="stylesheet" href="candidate.css">
+</head>
+<body>
+<div class="news-ticker">
+    <marquee scrollamount="6">
+         📢 Important: University Election 2026 is now live! | 
+        🗳️ Cast your vote responsibly | 
+        📊 Results will be visible after voting closes
+        ..........
+        📢 University Election 2025 is now live! |
+        🗳️ Please cast your vote responsibly |
+        📊 Election results will be visible after voting closes |
+        ..........
+        📢 University Election 2026 is now live! |
+        🗳️ Please cast your vote responsibly |
+        📊 Election results will be visible after voting closes
+        ..........
+        📢 Important: University Election 2026 is now live! | 
+        🗳️ Cast your vote responsibly | 
+        📊 Results will be visible after voting closes
+        ..........
+        📢 University Election 2025 is now live! |
+        🗳️ Please cast your vote responsibly |
+        📊 Election results will be visible after voting closes |
+        ..........
+        📢 University Election 2026 is now live! |
+        🗳️ Please cast your vote responsibly |
+        📊 Election results will be visible after voting closes
+        ..........
+
+    </marquee>
+</div>
+<nav class="navbar">
+    <div class="logo">GO VOTE</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="candidate.html">Candidate</a></li>
+        <li><a href="result.html">Result</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+    <section class="candidate-section">
+        <h1>Voter Verification</h1>
+
+        <form onsubmit="return verifyVoter()">
+            <input type="text" id="name" placeholder="Enter Full Name" required><br><br>
+            <input type="text" id="cnic" placeholder="Enter CNIC (13 digits)" required><br><br>
+            <button type="submit" class="year-btn">Proceed</button>
+        </form>
+    </section>
+</div>
+
+<script src="voting.js"></script>
+</body>
+</html>

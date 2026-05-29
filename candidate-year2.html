@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>2nd Year Candidates | Go Vote</title>
+    <link rel="stylesheet" href="candidate-year.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">GO <span>VOTE</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="candidate.html" class="active">Candidate</a></li>
+            <li><a href="result.html">Result</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Heading -->
+    <div class="container">
+    <section class="heading">
+        <h1>Online Voting System</h1>
+        <p>2<sup>nd</sup> Year Candidates</p>
+    </section>
+
+    <!-- Cards -->
+    <section class="cards">
+        <div class="card">
+            <img src="default-male-avatar-profile-icon-social-media-user-free-vector.jpg" alt="Abhay">
+            <h3>Alian</h3>
+            <span>AI Department</span>
+            <button onclick="vote('year2','Alian')">Vote Now</button>
+        </div>
+
+        <div class="card">
+            <img src="default-avatar-profile-icon-default-avatar-profile-icon-grey-photo-placeholder-illustrations-vectors-105356006.webp" alt="Mayank">
+            <h3>Amarha</h3>
+            <span>CE Department</span>
+            <button onclick="vote('year2','Amarha')">Vote Now</button>
+        </div>
+
+        <div class="card">
+            <img src="default-male-avatar-profile-icon-social-media-user-free-vector.jpg" alt="Prakash">
+            <h3>Faris</h3>
+            <span>CY Department</span>
+            <button onclick="vote('year2','Faris')">Vote Now</button>
+        </div>
+    </section>
+</div>
+    <footer class="footer">
+        <div class="footer-top">
+        <ul class="list">
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+            <li>
+                <a href="about.html">About</a>
+            </li>
+            <li>
+                <a href="#">Suggestion</a>
+            </li>
+            <li>
+                <a href="#">Contact</a>
+            </li>
+        </ul>
+        <div class="social">
+            <a href="#"><i class='bx bxl-facebook-circle'></i></a>
+            <a href="#"><i class='bx bxl-twitter' ></i></a>
+            <a href="#"><i class='bx bxl-linkedin' ></i></a>
+            <a href="#"><i class='bx bxl-instagram' ></i></a>
+            <a href="#"><i class='bx bxl-pinterest' ></i></a>
+
+        </div>
+    </div>
+    </footer>
+    <script src="voting.js"></script>
+</body>
+</html>
